@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <link rel="icon" type="image/png" href="jt.png" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      min-height: 100vh;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #ffffff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+
+    .logo a {
+      font-size: 26px;
+      font-weight: bold;
+      color: #5a2ca0;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    nav ul li a {
+      color: #5a2ca0;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      color: #0fdc37;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* CONTACT SECTION */
+    .contact {
+      margin-top: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .contact img.main {
+      max-width: 90%;
+      width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .social-links img {
+      width: 35px;
+      transition: transform 0.3s;
+    }
+
+    .social-links img:hover {
+      transform: scale(1.2);
+    }
+
+    /* MOBILE MENU */
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo"><a href="index.html">Jitumoni</a></div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="vlog.html">Vlog</a></li>
+     
+      <li><a href="contact.html">Contact</a></li>    <!--
+      <li><a href="Login.html">Login</a></li>
+      -->
+    </ul>
+  </nav>
+
+  <!-- CONTACT CONTENT -->
+  <section class="contact">
+    <img class="main" src="Thank.jpg" alt="Thank you" />
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/ahmed_jitumoni/?r=nametag" target="_blank">
+        <img src="instagram_social media_social network_icon.png" alt="Instagram" />
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=100090332475742" target="_blank">
+        <img src="facebook_logo_internet_icon.png" alt="Facebook" />
+      </a>
+      <a href="https://www.youtube.com/@bekarengineer6506" target="_blank">
+        <img src="youtube.png" alt="YouTube" />
+      </a>
+    </div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>

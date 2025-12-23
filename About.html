@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+  <link rel="icon" type="image/png" href="jt.png" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      min-height: 100vh;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #ffffff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+
+    .logo a {
+      font-size: 26px;
+      font-weight: bold;
+      color: #5a2ca0;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    nav ul li a {
+      color: #5a2ca0;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      color: #0fdc37;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      margin-top: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .about img {
+      width: 260px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .about h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .about h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      max-width: 700px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* MOBILE MENU */
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .about h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo"><a href="index.html">Jitumoni</a></div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="vlog.html">Vlog</a></li>
+
+      <li><a href="contact.html">Contact</a></li>
+      <!--
+      <li><a href="Login.html">Login</a></li>
+    -->
+    </ul>
+  </nav>
+
+  <!-- ABOUT CONTENT -->
+  <section class="about">
+    <img src="IMG-20210910-WA0002 (2).jpg" alt="Jitumoni" />
+    <h1>About Me</h1>
+    <h2>Hi, I am Jitumoni Ahmed</h2>
+    <p>
+        I am a Civil Engineer with a passion for building and designing. I also work part-time as a video creator, sharing creative content and stories online. Welcome to my personal space where engineering meets creativity
+
+    </p>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>

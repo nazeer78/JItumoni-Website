@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vlog</title>
+  <link rel="icon" type="image/png" href="jt.png" />
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f7fb;
+      line-height:1.6;
+    }
+
+    /* NAVBAR */
+    nav{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#fff;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 4px 20px rgba(0,0,0,.08);
+      z-index:1000;
+    }
+
+    .logo a{
+      font-size:24px;
+      font-weight:700;
+      color:#4f46e5;
+      text-decoration:none;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:24px;
+      align-items:center;
+    }
+
+    nav ul li a{  
+
+        
+    color: #5a2ca0;
+   
+      font-weight:600;
+    text-decoration: none;
+    }
+
+    nav ul li a:hover{
+      color:#4f46e5;
+    }
+
+    .btn{
+      padding:8px 16px;
+      background:#4f46e5;
+      color:#fff;
+      border-radius:20px;
+    }
+
+    .btn:hover{
+      background:#3730a3;
+    }
+
+    .menu-toggle{
+      display:none;
+      font-size:28px;
+      cursor:pointer;
+    }
+
+    /* PAGE CONTENT */
+    h1{
+      margin-top:100px;
+      text-align:center;
+      font-size:32px;
+      color:#111827;
+    }
+
+    .section{
+      padding:30px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .section h2{
+      margin-bottom:16px;
+      color:#1f2933;
+    }
+
+    .videos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:18px;
+    }
+
+    iframe{
+      width:100%;
+      height:220px;
+      border:none;
+      border-radius:14px;
+      box-shadow:0 10px 25px rgba(0,0,0,.15);
+    }
+
+    /* MOBILE */
+    @media(max-width:768px){
+      .menu-toggle{
+        display:block;
+      }
+
+      nav ul{
+        position:absolute;
+        top:70px;
+        right:0;
+        background:#fff;
+        width:220px;
+        flex-direction:column;
+        padding:20px;
+        display:none;
+        box-shadow:0 10px 25px rgba(0,0,0,.15);
+        border-radius:0 0 12px 12px;
+      }
+
+      nav ul.active{
+        display:flex;
+      }
+
+      .btn{
+        width:100%;
+        text-align:center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo"><a href="#">Jitumoni</a></div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="vlog.html">Vlog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+     
+    </ul>
+  </nav>
+
+  <h1>My Vlogs</h1>
+
+  <div class="section">
+    <h2>Latest Vlogs</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed/8kEVKcIuaiU" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/2GrxWfzYCAE" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/pxIYk7vUTE0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Other Vlogs</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed/0vrIieaWAIw" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/lY4_cNcAiH0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/AnPc5Vmca1Y" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/i0zbyQop1XM" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/l_1YxNUdqx4" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu(){
+      document.querySelector('nav ul').classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
